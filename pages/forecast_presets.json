@@ -1,0 +1,27 @@
+{
+  "Preset1": {
+    "horizon": 5,
+    "last_k": 3,
+    "model_choice": "ARIMA",
+    "show_adv": true,
+    "ets_params_ui": {
+      "trend": "add",
+      "damped": true,
+      "use_boxcox": "auto"
+    },
+    "arima_params_ui": {
+      "order": [
+        2,
+        2,
+        1
+      ]
+    },
+    "prophet_params_ui": {
+      "interval_width": 0.95,
+      "changepoint_prior_scale": 0.05,
+      "n_changepoints": 5,
+      "seasonality_mode": "additive",
+      "growth": "linear"
+    }
+  }
+}
